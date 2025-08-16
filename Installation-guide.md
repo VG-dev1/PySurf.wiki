@@ -1,12 +1,12 @@
 # PySurf installation guide
 
 In this tutorial, you'll learn how to download, and open PySurf correctly on your PC.
+> Important: This tutorial is only for Windows!
 
 # System requirements
 * Windows 7 or later
 * 4 GB RAM or more
 * 1 GB storage or more
-> Reported crashing issues on Linux, proceed with caution!
 
 # Download PySurf
 1. Go to my [GitHub repository](https://www.github.com/VG-dev1/PySurf).
